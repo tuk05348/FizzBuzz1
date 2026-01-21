@@ -6,13 +6,31 @@ namespace FizzBuzz1Tests
     public sealed class FizzBuzz1Tests
     {
         [TestMethod]
-        public void SetRange_WithStartAndEnd_UpdatesStartAndEnd()
+        public void SetRange_WithValidStartAndEnd_UpdatesStartAndEnd()
         {
             FizzBuzz1 fizzBuzz1 = new FizzBuzz1();
             fizzBuzz1.SetRange(1, 2);
 
             Assert.AreEqual(1, fizzBuzz1.StartNumber);
             Assert.AreEqual(2, fizzBuzz1.EndNumber);
+        }
+
+        [TestMethod]
+        public void SetRange_WithInvalidStart_ThrowsArgumentException()
+        {
+            FizzBuzz1 fizzBuzz1 = new FizzBuzz1();
+            
+            try
+            {
+                fizzBuzz1.SetRange(2, 1);
+            }
+            catch (ArgumentException e)
+            {
+                StringAssert.Contains(e.Message, FizzBuzz1.InvalidStartNumberMessage);
+                return;
+            }
+
+            Assert.Fail("The expected exception was not thrown");
         }
     }
 }

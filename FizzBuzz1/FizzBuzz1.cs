@@ -3,6 +3,8 @@
 
     public class FizzBuzz1
     {
+
+        public const string InvalidStartNumberMessage = "Invalid range: StartNumber is greater than EndNumber.";
         public int StartNumber { get; set; }
         public int EndNumber { get; set; }
 
