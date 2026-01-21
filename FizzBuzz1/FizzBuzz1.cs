@@ -5,6 +5,7 @@
     {
 
         public const string InvalidStartNumberMessage = "Invalid range: StartNumber is greater than EndNumber.";
+        
         public int StartNumber { get; set; }
         public int EndNumber { get; set; }
 
@@ -18,6 +19,11 @@
 
         public void SetRange(int startNumber, int endNumber)
         {
+            if(startNumber > endNumber)
+            {
+                throw new ArgumentException(InvalidStartNumberMessage);
+            }
+
             StartNumber = startNumber;
             EndNumber = endNumber;
         }
