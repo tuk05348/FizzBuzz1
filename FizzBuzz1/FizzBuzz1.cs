@@ -16,7 +16,8 @@
 
         public void SetRange(int startNumber, int endNumber)
         {
-
+            StartNumber = startNumber;
+            EndNumber = endNumber;
         }
 
         public string GetOutput()
