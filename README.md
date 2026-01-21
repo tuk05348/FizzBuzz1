@@ -1,0 +1,1 @@
+A basic project to refresh my knowledge in C# .NET by extending the classic FizzBuzz problem.
