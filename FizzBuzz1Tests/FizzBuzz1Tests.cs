@@ -6,7 +6,7 @@ namespace FizzBuzz1Tests
     [TestClass]
     public sealed class FizzBuzz1Tests
     {
-        public const string fizzString = "1 2 fizz 4 buzz fizz 7 8 fizz buzz 11 fizz 13 14 buzz 16 17 fizz 19 buzz";
+        public const string fizzString = "1 2 fizz 4 buzz fizz 7 8 fizz buzz 11 fizz 13 14 fizzbuzz 16 17 fizz 19 buzz";
 
         [TestMethod]
         public void SetRange_WithValidStartAndEnd_UpdatesStartAndEnd()
