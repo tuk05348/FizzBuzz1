@@ -1,4 +1,6 @@
-﻿namespace FizzBuzz1NS
+﻿using System.Text;
+
+namespace FizzBuzz1NS
 {
 
     public class FizzBuzz1
@@ -30,7 +32,20 @@
 
         public string GetOutput()
         {
-            return "";
+            StringBuilder sb = new StringBuilder();
+
+            for(int i=StartNumber; i<=EndNumber; i++)
+            {
+                if(i % 3 == 0)
+                {
+                    sb.Append("fizz ");
+                }
+                else
+                {
+                    sb.Append(i + " ");
+                }
+            }
+            return sb.ToString().TrimEnd();
         }
 
     }
