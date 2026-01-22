@@ -36,7 +36,11 @@ namespace FizzBuzz1NS
 
             for(int i=StartNumber; i<=EndNumber; i++)
             {
-                if(i % 3 == 0)
+                if(i % 5 == 0)
+                {
+                    sb.Append("buzz ");
+                }
+                else if(i % 3 == 0)
                 {
                     sb.Append("fizz ");
                 }
