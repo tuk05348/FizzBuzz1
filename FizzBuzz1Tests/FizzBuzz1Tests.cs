@@ -6,7 +6,7 @@ namespace FizzBuzz1Tests
     [TestClass]
     public sealed class FizzBuzz1Tests
     {
-        public const string fizzString = "1 2 fizz 4 5 fizz 7 8 fizz 10 11 fizz 13 14 fizz";
+        public const string fizzString = "1 2 fizz 4 buzz fizz 7 8 fizz buzz 11 fizz 13 14 buzz 16 17 fizz 19 buzz";
 
         [TestMethod]
         public void SetRange_WithValidStartAndEnd_UpdatesStartAndEnd()
@@ -37,9 +37,9 @@ namespace FizzBuzz1Tests
         }
 
         [TestMethod]
-        public void GetOutPut_WithFactorsOfThree_PrintsFizz()
+        public void GetOutPut_WithFactorsOfThreeAndFive_PrintsFizzAndBuzz()
         {
-            FizzBuzz1 fizzBuzz1 = new FizzBuzz1(1, 15);
+            FizzBuzz1 fizzBuzz1 = new FizzBuzz1(1, 20);
 
             Assert.AreEqual(fizzString, fizzBuzz1.GetOutput());
         }
