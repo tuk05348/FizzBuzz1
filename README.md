@@ -1,1 +1,1 @@
-A basic project to refresh my knowledge in C# .NET by extending the classic FizzBuzz problem.
+A basic project to refresh my knowledge in C# .NET by extending the classic FizzBuzz problem. See the documentation site [here](https://tuk05348.github.io/FizzBuzz1/).
