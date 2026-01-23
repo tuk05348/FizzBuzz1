@@ -39,7 +39,8 @@ namespace FizzBuzz1Tests
         [TestMethod]
         public void GetOutPut_WithFactorsOfThreeAndFive_PrintsFizzAndBuzz()
         {
-            FizzBuzz1 fizzBuzz1 = new FizzBuzz1(1, 20);
+            FizzBuzz1 fizzBuzz1 = new FizzBuzz1();
+            fizzBuzz1.SetRange(1, 20);
 
             Assert.AreEqual(fizzString, fizzBuzz1.GetOutput());
         }
