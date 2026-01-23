@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: FizzBuzz1Tests
+  commentId: N:FizzBuzz1Tests
+  id: FizzBuzz1Tests
+  children:
+  - FizzBuzz1Tests.FizzBuzz1Tests
+  langs:
+  - csharp
+  - vb
+  name: FizzBuzz1Tests
+  nameWithType: FizzBuzz1Tests
+  fullName: FizzBuzz1Tests
+  type: Namespace
+  assemblies:
+  - FizzBuzz1Tests
+references:
+- uid: FizzBuzz1Tests.FizzBuzz1Tests
+  commentId: T:FizzBuzz1Tests.FizzBuzz1Tests
+  href: FizzBuzz1Tests.FizzBuzz1Tests.html
+  name: FizzBuzz1Tests
+  nameWithType: FizzBuzz1Tests
+  fullName: FizzBuzz1Tests.FizzBuzz1Tests

@@ -1,0 +1,18 @@
+{
+  "FizzBuzz1NS": "FizzBuzz1NS.yml",
+  "FizzBuzz1NS.FizzBuzz1": "FizzBuzz1NS.FizzBuzz1.yml",
+  "FizzBuzz1NS.FizzBuzz1.#ctor": "FizzBuzz1NS.FizzBuzz1.yml",
+  "FizzBuzz1NS.FizzBuzz1.Buzz": "FizzBuzz1NS.FizzBuzz1.yml",
+  "FizzBuzz1NS.FizzBuzz1.EndNumber": "FizzBuzz1NS.FizzBuzz1.yml",
+  "FizzBuzz1NS.FizzBuzz1.Fizz": "FizzBuzz1NS.FizzBuzz1.yml",
+  "FizzBuzz1NS.FizzBuzz1.GetOutput": "FizzBuzz1NS.FizzBuzz1.yml",
+  "FizzBuzz1NS.FizzBuzz1.InvalidRangeMessage": "FizzBuzz1NS.FizzBuzz1.yml",
+  "FizzBuzz1NS.FizzBuzz1.SetRange(System.Int32,System.Int32)": "FizzBuzz1NS.FizzBuzz1.yml",
+  "FizzBuzz1NS.FizzBuzz1.StartNumber": "FizzBuzz1NS.FizzBuzz1.yml",
+  "FizzBuzz1Tests": "FizzBuzz1Tests.yml",
+  "FizzBuzz1Tests.FizzBuzz1Tests": "FizzBuzz1Tests.FizzBuzz1Tests.yml",
+  "FizzBuzz1Tests.FizzBuzz1Tests.GetOutPut_WithFactorsOfThreeAndFive_PrintsFizzAndBuzz": "FizzBuzz1Tests.FizzBuzz1Tests.yml",
+  "FizzBuzz1Tests.FizzBuzz1Tests.SetRange_WithInvalidRange_ThrowsArgumentException": "FizzBuzz1Tests.FizzBuzz1Tests.yml",
+  "FizzBuzz1Tests.FizzBuzz1Tests.SetRange_WithValidStartAndEnd_UpdatesStartAndEnd": "FizzBuzz1Tests.FizzBuzz1Tests.yml",
+  "FizzBuzz1Tests.FizzBuzz1Tests.fizzString": "FizzBuzz1Tests.FizzBuzz1Tests.yml"
+}

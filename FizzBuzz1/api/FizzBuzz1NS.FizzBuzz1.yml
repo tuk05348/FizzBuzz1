@@ -1,0 +1,619 @@
+### YamlMime:ManagedReference
+items:
+- uid: FizzBuzz1NS.FizzBuzz1
+  commentId: T:FizzBuzz1NS.FizzBuzz1
+  id: FizzBuzz1
+  parent: FizzBuzz1NS
+  children:
+  - FizzBuzz1NS.FizzBuzz1.#ctor
+  - FizzBuzz1NS.FizzBuzz1.Buzz
+  - FizzBuzz1NS.FizzBuzz1.EndNumber
+  - FizzBuzz1NS.FizzBuzz1.Fizz
+  - FizzBuzz1NS.FizzBuzz1.GetOutput
+  - FizzBuzz1NS.FizzBuzz1.InvalidRangeMessage
+  - FizzBuzz1NS.FizzBuzz1.SetRange(System.Int32,System.Int32)
+  - FizzBuzz1NS.FizzBuzz1.StartNumber
+  langs:
+  - csharp
+  - vb
+  name: FizzBuzz1
+  nameWithType: FizzBuzz1
+  fullName: FizzBuzz1NS.FizzBuzz1
+  type: Class
+  source:
+    remote:
+      path: FizzBuzz1/FizzBuzz1.cs
+      branch: master
+      repo: https://github.com/tuk05348/FizzBuzz1.git
+    id: FizzBuzz1
+    path: FizzBuzz1.cs
+    startLine: 7
+  assemblies:
+  - FizzBuzz1
+  namespace: FizzBuzz1NS
+  summary: This class runs the classic FizzBuzz coding exercise in the C# Language.
+  example: []
+  syntax:
+    content: public class FizzBuzz1
+    content.vb: Public Class FizzBuzz1
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: FizzBuzz1NS.FizzBuzz1.InvalidRangeMessage
+  commentId: F:FizzBuzz1NS.FizzBuzz1.InvalidRangeMessage
+  id: InvalidRangeMessage
+  parent: FizzBuzz1NS.FizzBuzz1
+  langs:
+  - csharp
+  - vb
+  name: InvalidRangeMessage
+  nameWithType: FizzBuzz1.InvalidRangeMessage
+  fullName: FizzBuzz1NS.FizzBuzz1.InvalidRangeMessage
+  type: Field
+  source:
+    remote:
+      path: FizzBuzz1/FizzBuzz1.cs
+      branch: master
+      repo: https://github.com/tuk05348/FizzBuzz1.git
+    id: InvalidRangeMessage
+    path: FizzBuzz1.cs
+    startLine: 12
+  assemblies:
+  - FizzBuzz1
+  namespace: FizzBuzz1NS
+  summary: Error message printed for when the user has submitted an invalid range to the SetRange method.
+  example: []
+  syntax:
+    content: 'public const string InvalidRangeMessage = "Invalid range: StartNumber is greater than EndNumber."'
+    return:
+      type: System.String
+    content.vb: 'Public Const InvalidRangeMessage As String = "Invalid range: StartNumber is greater than EndNumber."'
+- uid: FizzBuzz1NS.FizzBuzz1.Fizz
+  commentId: F:FizzBuzz1NS.FizzBuzz1.Fizz
+  id: Fizz
+  parent: FizzBuzz1NS.FizzBuzz1
+  langs:
+  - csharp
+  - vb
+  name: Fizz
+  nameWithType: FizzBuzz1.Fizz
+  fullName: FizzBuzz1NS.FizzBuzz1.Fizz
+  type: Field
+  source:
+    remote:
+      path: FizzBuzz1/FizzBuzz1.cs
+      branch: master
+      repo: https://github.com/tuk05348/FizzBuzz1.git
+    id: Fizz
+    path: FizzBuzz1.cs
+    startLine: 16
+  assemblies:
+  - FizzBuzz1
+  namespace: FizzBuzz1NS
+  summary: Fizz string used by GetOutput for factors of 3.
+  example: []
+  syntax:
+    content: public const string Fizz = "fizz"
+    return:
+      type: System.String
+    content.vb: Public Const Fizz As String = "fizz"
+- uid: FizzBuzz1NS.FizzBuzz1.Buzz
+  commentId: F:FizzBuzz1NS.FizzBuzz1.Buzz
+  id: Buzz
+  parent: FizzBuzz1NS.FizzBuzz1
+  langs:
+  - csharp
+  - vb
+  name: Buzz
+  nameWithType: FizzBuzz1.Buzz
+  fullName: FizzBuzz1NS.FizzBuzz1.Buzz
+  type: Field
+  source:
+    remote:
+      path: FizzBuzz1/FizzBuzz1.cs
+      branch: master
+      repo: https://github.com/tuk05348/FizzBuzz1.git
+    id: Buzz
+    path: FizzBuzz1.cs
+    startLine: 20
+  assemblies:
+  - FizzBuzz1
+  namespace: FizzBuzz1NS
+  summary: Buzz string used by GetOutput for factors of 5.
+  example: []
+  syntax:
+    content: public const string Buzz = "buzz"
+    return:
+      type: System.String
+    content.vb: Public Const Buzz As String = "buzz"
+- uid: FizzBuzz1NS.FizzBuzz1.StartNumber
+  commentId: P:FizzBuzz1NS.FizzBuzz1.StartNumber
+  id: StartNumber
+  parent: FizzBuzz1NS.FizzBuzz1
+  langs:
+  - csharp
+  - vb
+  name: StartNumber
+  nameWithType: FizzBuzz1.StartNumber
+  fullName: FizzBuzz1NS.FizzBuzz1.StartNumber
+  type: Property
+  source:
+    remote:
+      path: FizzBuzz1/FizzBuzz1.cs
+      branch: master
+      repo: https://github.com/tuk05348/FizzBuzz1.git
+    id: StartNumber
+    path: FizzBuzz1.cs
+    startLine: 25
+  assemblies:
+  - FizzBuzz1
+  namespace: FizzBuzz1NS
+  summary: Starting number for inclusive range used by GetOuput.
+  example: []
+  syntax:
+    content: public int StartNumber { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property StartNumber As Integer
+  overload: FizzBuzz1NS.FizzBuzz1.StartNumber*
+- uid: FizzBuzz1NS.FizzBuzz1.EndNumber
+  commentId: P:FizzBuzz1NS.FizzBuzz1.EndNumber
+  id: EndNumber
+  parent: FizzBuzz1NS.FizzBuzz1
+  langs:
+  - csharp
+  - vb
+  name: EndNumber
+  nameWithType: FizzBuzz1.EndNumber
+  fullName: FizzBuzz1NS.FizzBuzz1.EndNumber
+  type: Property
+  source:
+    remote:
+      path: FizzBuzz1/FizzBuzz1.cs
+      branch: master
+      repo: https://github.com/tuk05348/FizzBuzz1.git
+    id: EndNumber
+    path: FizzBuzz1.cs
+    startLine: 29
+  assemblies:
+  - FizzBuzz1
+  namespace: FizzBuzz1NS
+  summary: Ending number for inclusive range used by GetOuput
+  example: []
+  syntax:
+    content: public int EndNumber { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property EndNumber As Integer
+  overload: FizzBuzz1NS.FizzBuzz1.EndNumber*
+- uid: FizzBuzz1NS.FizzBuzz1.#ctor
+  commentId: M:FizzBuzz1NS.FizzBuzz1.#ctor
+  id: '#ctor'
+  parent: FizzBuzz1NS.FizzBuzz1
+  langs:
+  - csharp
+  - vb
+  name: FizzBuzz1()
+  nameWithType: FizzBuzz1.FizzBuzz1()
+  fullName: FizzBuzz1NS.FizzBuzz1.FizzBuzz1()
+  type: Constructor
+  source:
+    remote:
+      path: FizzBuzz1/FizzBuzz1.cs
+      branch: master
+      repo: https://github.com/tuk05348/FizzBuzz1.git
+    id: .ctor
+    path: FizzBuzz1.cs
+    startLine: 34
+  assemblies:
+  - FizzBuzz1
+  namespace: FizzBuzz1NS
+  summary: No argument constructor to create an instance of the FizzBuzz1 class.
+  example: []
+  syntax:
+    content: public FizzBuzz1()
+    content.vb: Public Sub New()
+  overload: FizzBuzz1NS.FizzBuzz1.#ctor*
+  nameWithType.vb: FizzBuzz1.New()
+  fullName.vb: FizzBuzz1NS.FizzBuzz1.New()
+  name.vb: New()
+- uid: FizzBuzz1NS.FizzBuzz1.SetRange(System.Int32,System.Int32)
+  commentId: M:FizzBuzz1NS.FizzBuzz1.SetRange(System.Int32,System.Int32)
+  id: SetRange(System.Int32,System.Int32)
+  parent: FizzBuzz1NS.FizzBuzz1
+  langs:
+  - csharp
+  - vb
+  name: SetRange(int, int)
+  nameWithType: FizzBuzz1.SetRange(int, int)
+  fullName: FizzBuzz1NS.FizzBuzz1.SetRange(int, int)
+  type: Method
+  source:
+    remote:
+      path: FizzBuzz1/FizzBuzz1.cs
+      branch: master
+      repo: https://github.com/tuk05348/FizzBuzz1.git
+    id: SetRange
+    path: FizzBuzz1.cs
+    startLine: 43
+  assemblies:
+  - FizzBuzz1
+  namespace: FizzBuzz1NS
+  summary: >-
+    SetRange method which sets the range of the output returned by GetOuput.
+
+    Takes in a startNumber and endNumber to be assigned to the start and end of the range.
+  example: []
+  syntax:
+    content: public void SetRange(int startNumber, int endNumber)
+    parameters:
+    - id: startNumber
+      type: System.Int32
+      description: The start of the inclusive range.
+    - id: endNumber
+      type: System.Int32
+      description: The end of the inclusive range.
+    content.vb: Public Sub SetRange(startNumber As Integer, endNumber As Integer)
+  overload: FizzBuzz1NS.FizzBuzz1.SetRange*
+  exceptions:
+  - type: System.ArgumentException
+    commentId: T:System.ArgumentException
+    description: Thrown when an invalid range is given, i.e. the startNumber is greater than the endNumber.
+  nameWithType.vb: FizzBuzz1.SetRange(Integer, Integer)
+  fullName.vb: FizzBuzz1NS.FizzBuzz1.SetRange(Integer, Integer)
+  name.vb: SetRange(Integer, Integer)
+- uid: FizzBuzz1NS.FizzBuzz1.GetOutput
+  commentId: M:FizzBuzz1NS.FizzBuzz1.GetOutput
+  id: GetOutput
+  parent: FizzBuzz1NS.FizzBuzz1
+  langs:
+  - csharp
+  - vb
+  name: GetOutput()
+  nameWithType: FizzBuzz1.GetOutput()
+  fullName: FizzBuzz1NS.FizzBuzz1.GetOutput()
+  type: Method
+  source:
+    remote:
+      path: FizzBuzz1/FizzBuzz1.cs
+      branch: master
+      repo: https://github.com/tuk05348/FizzBuzz1.git
+    id: GetOutput
+    path: FizzBuzz1.cs
+    startLine: 65
+  assemblies:
+  - FizzBuzz1
+  namespace: FizzBuzz1NS
+  summary: >-
+    Prints each number in an inclusive range using the Start and EndNumbers set by SetRange.
+
+    If the current number is a factor of 15, print fizzbuzz.
+
+    If the current number is a factor of 5, print buzz.
+
+    If the current number is a factor of 3, print fizz.
+
+    If the current number is not a factor of 15, 5, or 3, print the number as is.
+  example: []
+  syntax:
+    content: public string GetOutput()
+    return:
+      type: System.String
+      description: A space separated list of numbers/strings within the inclusive range.
+    content.vb: Public Function GetOutput() As String
+  overload: FizzBuzz1NS.FizzBuzz1.GetOutput*
+references:
+- uid: FizzBuzz1NS
+  commentId: N:FizzBuzz1NS
+  href: FizzBuzz1NS.html
+  name: FizzBuzz1NS
+  nameWithType: FizzBuzz1NS
+  fullName: FizzBuzz1NS
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: FizzBuzz1NS.FizzBuzz1.StartNumber*
+  commentId: Overload:FizzBuzz1NS.FizzBuzz1.StartNumber
+  href: FizzBuzz1NS.FizzBuzz1.html#FizzBuzz1NS_FizzBuzz1_StartNumber
+  name: StartNumber
+  nameWithType: FizzBuzz1.StartNumber
+  fullName: FizzBuzz1NS.FizzBuzz1.StartNumber
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: FizzBuzz1NS.FizzBuzz1.EndNumber*
+  commentId: Overload:FizzBuzz1NS.FizzBuzz1.EndNumber
+  href: FizzBuzz1NS.FizzBuzz1.html#FizzBuzz1NS_FizzBuzz1_EndNumber
+  name: EndNumber
+  nameWithType: FizzBuzz1.EndNumber
+  fullName: FizzBuzz1NS.FizzBuzz1.EndNumber
+- uid: FizzBuzz1NS.FizzBuzz1.#ctor*
+  commentId: Overload:FizzBuzz1NS.FizzBuzz1.#ctor
+  href: FizzBuzz1NS.FizzBuzz1.html#FizzBuzz1NS_FizzBuzz1__ctor
+  name: FizzBuzz1
+  nameWithType: FizzBuzz1.FizzBuzz1
+  fullName: FizzBuzz1NS.FizzBuzz1.FizzBuzz1
+  nameWithType.vb: FizzBuzz1.New
+  fullName.vb: FizzBuzz1NS.FizzBuzz1.New
+  name.vb: New
+- uid: System.ArgumentException
+  commentId: T:System.ArgumentException
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.argumentexception
+  name: ArgumentException
+  nameWithType: ArgumentException
+  fullName: System.ArgumentException
+- uid: FizzBuzz1NS.FizzBuzz1.SetRange*
+  commentId: Overload:FizzBuzz1NS.FizzBuzz1.SetRange
+  href: FizzBuzz1NS.FizzBuzz1.html#FizzBuzz1NS_FizzBuzz1_SetRange_System_Int32_System_Int32_
+  name: SetRange
+  nameWithType: FizzBuzz1.SetRange
+  fullName: FizzBuzz1NS.FizzBuzz1.SetRange
+- uid: FizzBuzz1NS.FizzBuzz1.GetOutput*
+  commentId: Overload:FizzBuzz1NS.FizzBuzz1.GetOutput
+  href: FizzBuzz1NS.FizzBuzz1.html#FizzBuzz1NS_FizzBuzz1_GetOutput
+  name: GetOutput
+  nameWithType: FizzBuzz1.GetOutput
+  fullName: FizzBuzz1NS.FizzBuzz1.GetOutput

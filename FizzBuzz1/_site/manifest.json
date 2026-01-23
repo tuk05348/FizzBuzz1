@@ -1,0 +1,144 @@
+{
+  "source_base_path": "C:/Users/niaz/source/repos/FizzBuzz1/FizzBuzz1",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/FizzBuzz1NS.FizzBuzz1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/FizzBuzz1NS.FizzBuzz1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "FizzBuzz1NS.FizzBuzz1",
+      "Summary": "<p sourcefile=\"api/FizzBuzz1NS.FizzBuzz1.yml\" sourcestartlinenumber=\"1\">This class runs the classic FizzBuzz coding exercise in the C# Language.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/FizzBuzz1NS.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/FizzBuzz1NS.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "FizzBuzz1NS",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/FizzBuzz1Tests.FizzBuzz1Tests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/FizzBuzz1Tests.FizzBuzz1Tests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "FizzBuzz1Tests.FizzBuzz1Tests",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/FizzBuzz1Tests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/FizzBuzz1Tests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "FizzBuzz1Tests",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

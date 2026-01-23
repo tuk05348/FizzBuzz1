@@ -1,0 +1,17 @@
+### YamlMime:TableOfContent
+items:
+- uid: FizzBuzz1NS
+  name: FizzBuzz1NS
+  type: Namespace
+  items:
+  - uid: FizzBuzz1NS.FizzBuzz1
+    name: FizzBuzz1
+    type: Class
+- uid: FizzBuzz1Tests
+  name: FizzBuzz1Tests
+  type: Namespace
+  items:
+  - uid: FizzBuzz1Tests.FizzBuzz1Tests
+    name: FizzBuzz1Tests
+    type: Class
+memberLayout: SamePage

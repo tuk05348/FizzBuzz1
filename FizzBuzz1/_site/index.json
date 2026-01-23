@@ -1,0 +1,37 @@
+{
+  "api/FizzBuzz1NS.FizzBuzz1.html": {
+    "href": "api/FizzBuzz1NS.FizzBuzz1.html",
+    "title": "Class FizzBuzz1 | FizzBuzz1",
+    "summary": "Class FizzBuzz1 Namespace FizzBuzz1NS Assembly FizzBuzz1.dll This class runs the classic FizzBuzz coding exercise in the C# Language. public class FizzBuzz1 Inheritance object FizzBuzz1 Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Constructors FizzBuzz1() No argument constructor to create an instance of the FizzBuzz1 class. public FizzBuzz1() Fields Buzz Buzz string used by GetOutput for factors of 5. public const string Buzz = \"buzz\" Field Value string Fizz Fizz string used by GetOutput for factors of 3. public const string Fizz = \"fizz\" Field Value string InvalidRangeMessage Error message printed for when the user has submitted an invalid range to the SetRange method. public const string InvalidRangeMessage = \"Invalid range: StartNumber is greater than EndNumber.\" Field Value string Properties EndNumber Ending number for inclusive range used by GetOuput public int EndNumber { get; } Property Value int StartNumber Starting number for inclusive range used by GetOuput. public int StartNumber { get; } Property Value int Methods GetOutput() Prints each number in an inclusive range using the Start and EndNumbers set by SetRange. If the current number is a factor of 15, print fizzbuzz. If the current number is a factor of 5, print buzz. If the current number is a factor of 3, print fizz. If the current number is not a factor of 15, 5, or 3, print the number as is. public string GetOutput() Returns string A space separated list of numbers/strings within the inclusive range. SetRange(int, int) SetRange method which sets the range of the output returned by GetOuput. Takes in a startNumber and endNumber to be assigned to the start and end of the range. public void SetRange(int startNumber, int endNumber) Parameters startNumber int The start of the inclusive range. endNumber int The end of the inclusive range. Exceptions ArgumentException Thrown when an invalid range is given, i.e. the startNumber is greater than the endNumber."
+  },
+  "api/FizzBuzz1NS.html": {
+    "href": "api/FizzBuzz1NS.html",
+    "title": "Namespace FizzBuzz1NS | FizzBuzz1",
+    "summary": "Namespace FizzBuzz1NS Classes FizzBuzz1 This class runs the classic FizzBuzz coding exercise in the C# Language."
+  },
+  "api/FizzBuzz1Tests.FizzBuzz1Tests.html": {
+    "href": "api/FizzBuzz1Tests.FizzBuzz1Tests.html",
+    "title": "Class FizzBuzz1Tests | FizzBuzz1",
+    "summary": "Class FizzBuzz1Tests Namespace FizzBuzz1Tests Assembly FizzBuzz1Tests.dll [TestClass] public sealed class FizzBuzz1Tests Inheritance object FizzBuzz1Tests Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.ReferenceEquals(object, object) object.ToString() Fields fizzString public const string fizzString = \"1 2 fizz 4 buzz fizz 7 8 fizz buzz 11 fizz 13 14 fizzbuzz 16 17 fizz 19 buzz\" Field Value string Methods GetOutPut_WithFactorsOfThreeAndFive_PrintsFizzAndBuzz() [TestMethod] public void GetOutPut_WithFactorsOfThreeAndFive_PrintsFizzAndBuzz() SetRange_WithInvalidRange_ThrowsArgumentException() [TestMethod] public void SetRange_WithInvalidRange_ThrowsArgumentException() SetRange_WithValidStartAndEnd_UpdatesStartAndEnd() [TestMethod] public void SetRange_WithValidStartAndEnd_UpdatesStartAndEnd()"
+  },
+  "api/FizzBuzz1Tests.html": {
+    "href": "api/FizzBuzz1Tests.html",
+    "title": "Namespace FizzBuzz1Tests | FizzBuzz1",
+    "summary": "Namespace FizzBuzz1Tests Classes FizzBuzz1Tests"
+  },
+  "docs/getting-started.html": {
+    "href": "docs/getting-started.html",
+    "title": "Getting Started | FizzBuzz1",
+    "summary": "Getting Started"
+  },
+  "docs/introduction.html": {
+    "href": "docs/introduction.html",
+    "title": "Introduction | FizzBuzz1",
+    "summary": "Introduction"
+  },
+  "index.html": {
+    "href": "index.html",
+    "title": "This is the HOMEPAGE. | FizzBuzz1",
+    "summary": "This is the HOMEPAGE. Refer to Markdown for how to write markdown files. Quick Start Notes: Add images to the images folder if the file is referencing an image."
+  }
+}
