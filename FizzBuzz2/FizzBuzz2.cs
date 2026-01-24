@@ -5,6 +5,7 @@ namespace FizzBuzz2NS
 {
     public class FizzBuzz2 : FizzBuzz1
     {
+        public const string Lucky = "lucky";
 
         public override string GetOutput()
         {
@@ -14,7 +15,11 @@ namespace FizzBuzz2NS
             // Iterate across the range set by SetRange inclusively
             for (int i = StartNumber; i <= EndNumber; i++)
             {
-                if (i % 15 == 0)
+                if(i.ToString().Contains('3'))
+                {
+                    sb.Append(Lucky);
+                }
+                else if (i % 15 == 0)
                 {
                     // If the current number is divisible by 15, append fizz and buzz to the output string using both string constants..
                     sb.Append(Fizz + Buzz);
