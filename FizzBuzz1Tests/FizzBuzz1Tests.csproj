@@ -14,6 +14,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\FizzBuzz1\FizzBuzz1.csproj" />
+    <ProjectReference Include="..\FizzBuzz2\FizzBuzz2.csproj" />
   </ItemGroup>
 
   <ItemGroup>

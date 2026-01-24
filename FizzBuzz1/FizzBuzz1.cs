@@ -63,7 +63,7 @@ namespace FizzBuzz1NS
         /// If the current number is not a factor of 15, 5, or 3, print the number as is.
         /// </summary>
         /// <returns>A space separated list of numbers/strings within the inclusive range.</returns>
-        public string GetOutput()
+        public virtual string GetOutput()
         {
             // Create a new string builder to build our output string
             StringBuilder sb = new StringBuilder();

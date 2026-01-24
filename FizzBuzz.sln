@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FizzBuzz1", "FizzBuzz1\Fizz
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FizzBuzz1Tests", "FizzBuzz1Tests\FizzBuzz1Tests.csproj", "{D2A5D095-60C6-4726-80F0-194004410469}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FizzBuzz2", "FizzBuzz2\FizzBuzz2.csproj", "{550508DC-109C-499C-B3A8-88EC182BA641}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{D2A5D095-60C6-4726-80F0-194004410469}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D2A5D095-60C6-4726-80F0-194004410469}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D2A5D095-60C6-4726-80F0-194004410469}.Release|Any CPU.Build.0 = Release|Any CPU
+		{550508DC-109C-499C-B3A8-88EC182BA641}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{550508DC-109C-499C-B3A8-88EC182BA641}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{550508DC-109C-499C-B3A8-88EC182BA641}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{550508DC-109C-499C-B3A8-88EC182BA641}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
