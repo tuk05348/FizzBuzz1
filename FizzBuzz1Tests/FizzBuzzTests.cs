@@ -7,8 +7,9 @@ namespace FizzBuzz1Tests
     [TestClass]
     public sealed class FizzBuzzTests
     {
-        public const string fizzString = "1 2 fizz 4 buzz fizz 7 8 fizz buzz 11 fizz 13 14 fizzbuzz 16 17 fizz 19 buzz";
-        public const string fizzString2 = "1 2 lucky 4 buzz fizz 7 8 fizz buzz 11 fizz lucky 14 fizzbuzz 16 17 fizz 19 buzz";
+        public const string FizzString = "1 2 fizz 4 buzz fizz 7 8 fizz buzz 11 fizz 13 14 fizzbuzz 16 17 fizz 19 buzz";
+        public const string FizzString2 = "1 2 lucky 4 buzz fizz 7 8 fizz buzz 11 fizz lucky 14 fizzbuzz 16 17 fizz 19 buzz";
+        public const string ReportString = FizzString2 + "\n\n\tfizz: 4\n\tbuzz: 3\n\tfizzbuzz: 1\n\tlucky: 2\n\tinteger: 10";
 
         [TestMethod]
         public void SetRange_WithValidStartAndEnd_UpdatesStartAndEnd()
@@ -44,7 +45,7 @@ namespace FizzBuzz1Tests
             FizzBuzz1 fizzBuzz1 = new FizzBuzz1();
             fizzBuzz1.SetRange(1, 20);
 
-            Assert.AreEqual(fizzString, fizzBuzz1.GetOutput());
+            Assert.AreEqual(FizzString, fizzBuzz1.GetOutput());
         }
 
         [TestMethod]
@@ -53,7 +54,16 @@ namespace FizzBuzz1Tests
             FizzBuzz2 fizzBuzz2 = new FizzBuzz2();
             fizzBuzz2.SetRange(1, 20);
 
-            Assert.AreEqual(fizzString2, fizzBuzz2.GetOutput());
+            Assert.AreEqual(FizzString2, fizzBuzz2.GetOutput());
+        }
+
+        [TestMethod]
+        public void FizzBuzz2_GetReport_AllNumbers_PrintsOccurrencesOfEachStringOrInt()
+        {
+            FizzBuzz2 fizzBuzz2 = new FizzBuzz2();
+            fizzBuzz2.SetRange(1, 20);
+
+            Assert.AreEqual(ReportString, fizzBuzz2.GetReport());
         }
 
     }

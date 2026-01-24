@@ -44,7 +44,12 @@ namespace FizzBuzz2NS
             }
             // After the for loop completes, return the output string with all trailing spaces trimmed.
             return sb.ToString().TrimEnd();
-    }
+        }
+
+        public string GetReport()
+        {
+            return "";
+        }
 
     }
 }
